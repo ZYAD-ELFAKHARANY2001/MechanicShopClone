@@ -1,0 +1,24 @@
+services:
+  api:
+    build:
+      context: .
+      target: runtime
+    ports:
+      - "5225:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: Data Source=/app/Data/MechanicShop.db
+    volumes:
+      - mechanicshop-data:/app/Data
+    restart: unless-stopped
+
+  tests:
+    profiles:
+      - test
+    build:
+      context: .
+      target: test
+
+volumes:
+  mechanicshop-data:

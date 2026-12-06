@@ -1,0 +1,30 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]rtifacts/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+.playwright-mcp/
+*.user
+*.suo
+
+# Test output
+TestResults/
+
+# Local databases and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Local secrets and certificates
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json
+appsettings.*.local.json
